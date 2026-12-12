@@ -88,6 +88,8 @@ pid3=$!
 docker exec clab-lab1-part1-host4 tshark -i eth1 -f "host 1.1.1.1" -w /lab-folder/h4.pcap &
 pid4=$!
 
+sleep 5
+
 #echo $pid
 
 
@@ -133,6 +135,3 @@ mv lab-host2/h2.pcap ./submission
 mv lab-host3/h3.pcap ./submission
 mv lab-host4/h4.pcap ./submission
 tar czf submission.tgz ./submission
-
-
-
